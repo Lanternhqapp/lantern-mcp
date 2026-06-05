@@ -1,0 +1,36 @@
+{
+  "name": "lantern-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Lantern — connect Claude and other AI tools to your Lantern issue tracker",
+  "keywords": ["mcp", "model-context-protocol", "lantern", "claude", "ai"],
+  "homepage": "https://github.com/lanternhq/lantern-mcp",
+  "bugs": "https://github.com/lanternhq/lantern-mcp/issues",
+  "license": "MIT",
+  "author": "Lantern",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "lantern-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0",
+    "zod-to-json-schema": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
